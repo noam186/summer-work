@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sports Club Registration</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Sports Club Registration</h1>
+
+    <form>
+        <label>Full Name:</label><br>
+        <input type="text" placeholder="Enter your full name"><br>
+
+        <label>Email:</label><br>
+        <input type="email" placeholder="example@mail.com"><br>
+
+        <label>Age:</label><br>
+        <input type="number" min="6" max="18"><br>
+
+        <label>Date of Birth:</label><br>
+        <input type="date"><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" class="small"> Male
+        <input type="radio" name="gender" class="small"> Female
+        <br><br>
+
+        <label>Choose a Club:</label><br>
+        <select>
+            <option>Soccer</option>
+            <option>Basketball</option>
+            <option>Swimming</option>
+            <option>Tennis</option>
+        </select><br>
+
+        <label>Comments:</label><br>
+        <textarea rows="3"></textarea><br>
+
+        <input type="checkbox" class="small"> I agree to the registration terms
+        <br><br>
+
+        <input type="submit" value="Submit" class="btn">
+    </form>
+
+</body>
+</html>
